@@ -214,7 +214,7 @@ export default function App() {
         day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit'
       });
       setLastExecution(now);
-      toast.success('Dados enviados para processamento oficial e salvos no Supabase!', { duration: 5000 });
+      toast.success('Dados enviados com sucesso', { duration: 5000 });
     } catch (err) {
       console.error(err);
       setProcessingStatus('error');
